@@ -1,0 +1,160 @@
+/* Profile.css */
+
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  .profile-container {
+    background: url("https://assets-global.website-files.com/61e7be6e6f17f5346fc7ec9f/61e7be6f6f17f5a75bc7ed68_background-sign-in-tech-ui-kit-webflow-template.svg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center horizontally */
+    justify-content: center; /* Center vertically */
+  }
+  
+  .profile-card {
+    max-width: 800px;
+    width: 100%;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 1;
+  }
+  
+  .profile-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .profile-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    color: #333;
+  }
+  
+  .profile-header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-right: 20px;
+  }
+  
+  .profile-info {
+    margin-bottom: 20px;
+  }
+  
+  .profile-row {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+  }
+  
+  .profile-row label {
+    flex: 1;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .profile-row p {
+    flex: 2;
+    margin: 0;
+    padding-left: 10px;
+    color: #555;
+  }
+  
+  .edit-profile-form {
+    margin-top: 20px;
+  }
+  
+  .edit-profile-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+  }
+  
+  .edit-profile-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  
+  .bg-blue-500 {
+    background-color: #007bff;
+  }
+  
+  .bg-gray-500 {
+    background-color: #6c757d;
+  }
+  
+  .bg-green-500 {
+    background-color: #28a745;
+  }
+  
+  .text-white {
+    color: #fff;
+  }
+  
+  .py-2 {
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+  }
+  
+  .px-4 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .rounded {
+    border-radius: .25rem;
+  }
+  
+  .footer {
+    background: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+  }
+  .password-strength-bar {
+    height: 20px;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 5px;
+    margin-bottom: 15px;
+  }
+  
+  .password-strength-fill {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    transition: width 0.3s ease;
+  }
+  
+  .password-strength-fill.weak {
+    background-color: red;
+  }
+  
+  .password-strength-fill.strong {
+    background-color: orange;
+  }
+  
+  .password-strength-fill.very-strong {
+    background-color: green;
+  }
+  
